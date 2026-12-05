@@ -1,0 +1,22 @@
+name: Research question
+description: A question to answer from primary sources before a decision can be made
+title: "<question>?"
+labels: ["wayfinder:research"]
+body:
+  - type: textarea
+    id: question
+    attributes:
+      label: Question
+      description: The precise question this research answers.
+    validations:
+      required: true
+  - type: textarea
+    id: scope
+    attributes:
+      label: Scope and sources
+      description: What to cover, and which kinds of sources count (official docs, peer-reviewed papers, datasets…).
+  - type: textarea
+    id: unblocks
+    attributes:
+      label: Unblocks
+      description: Which decisions are waiting on this answer.

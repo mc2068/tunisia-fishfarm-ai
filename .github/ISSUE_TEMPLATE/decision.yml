@@ -1,0 +1,22 @@
+name: Design decision
+description: A decision to settle, usually recorded as an ADR
+title: "<decision to make>"
+labels: ["wayfinder:grilling"]
+body:
+  - type: textarea
+    id: question
+    attributes:
+      label: Question
+      description: The decision this ticket resolves.
+    validations:
+      required: true
+  - type: textarea
+    id: options
+    attributes:
+      label: Known options
+      description: Alternatives already on the table, if any.
+  - type: textarea
+    id: inputs
+    attributes:
+      label: Inputs
+      description: Research, prototypes or earlier decisions this depends on.
