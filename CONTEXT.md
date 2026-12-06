@@ -49,6 +49,9 @@ A sourced, timestamped finding a specialist returns: what was checked, what was 
 **Verdict**
 The outcome of an investigation: **benign** (nothing to do), **monitor** (watch closely) or **warn** (act now), with a confidence and the evidence it rests on.
 
+**Confidence**
+The probability that a verdict's level is right, computed from its evidence — how much of the dispatched evidence arrived, how far it agrees, and with what authority — never stated by the supervisor itself. The farm manager sees it as **low**, **medium** or **high**.
+
 **Guardrail**
 A fixed rule that bounds which verdict levels the evidence allows — for example "an oxygen *warn* needs an on-site reading". The supervisor chooses the verdict within the guardrails.
 
@@ -68,3 +71,20 @@ The conversational agent the farm manager talks to. It explains past verdicts fr
 
 **Digital twin**
 A live 3D view of a bay, its farms and cages, driven by the same readings, investigations and alerts as the real system.
+
+## Evaluation
+
+**Scenario**
+A fixed, replayable account of what happens in a bay over a stretch of time — cage readings and sensor faults, the public data for a real date, and any official notices — together with its expected outcome. A scenario plays out an incident, a look-alike or a quiet day, and drives both evaluation runs and the digital twin.
+
+**Expected outcome**
+A scenario's answer key, written before any run and never changed to match one: the expected verdict level (and, for an honestly borderline case, one other acceptable level), the incident type, the affected cages, the onset, and the key evidence a correct verdict must cite.
+
+**Look-alike**
+A scenario whose readings resemble an incident while the water is fine — for example a normal pre-dawn oxygen dip that stays above the danger level. Its expected verdict is *benign* or *monitor*, never *warn*.
+
+**Onset**
+The moment an incident begins to harm fish — for example oxygen crossing the danger level, or a storm reaching the bay.
+
+**Lead time**
+How long before the onset a verdict reached the farm manager.
