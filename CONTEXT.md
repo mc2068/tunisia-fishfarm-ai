@@ -55,6 +55,9 @@ The probability that a verdict's level is right, computed from its evidence — 
 **Guardrail**
 A fixed rule that bounds which verdict levels the evidence allows — for example "an oxygen *warn* needs an on-site reading". The supervisor chooses the verdict within the guardrails.
 
+**Fallback verdict**
+A verdict recorded by the guardrails alone, when no model can be reached to weigh the evidence. It takes the highest level the guardrails allow, always has *low* confidence, and is marked as an automated check wherever the farm manager sees it. A fallback verdict is still a verdict: a *warn* is sent and escalated like any other.
+
 **Alert**
 A verdict delivered to a farm manager. A *warn* verdict is sent at once, at any hour, and escalates to the backup contact if not acknowledged; *monitor* verdicts are gathered into the morning digest; *benign* verdicts are recorded but never sent.
 
