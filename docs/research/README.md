@@ -9,3 +9,17 @@ Each file follows the same structure:
 3. **Findings** — detail, with a citation for every claim.
 4. **Implications for this project** — what the findings mean for the decisions that depend on them.
 5. **Sources** — the full list, with links.
+
+## Index
+
+| File | Question |
+|---|---|
+| [fish-threats.md](fish-threats.md) | What threatens fish in Tunisian sea cages? |
+| [public-ocean-data.md](public-ocean-data.md) | Which public data can watch a Tunisian bay? |
+| [competitive-landscape.md](competitive-landscape.md) | Who already sells aquaculture monitoring? |
+| [whatsapp-and-darja.md](whatsapp-and-darja.md) | How do we reach farm managers on WhatsApp, and can an LLM handle Darja? |
+| [llm-and-agent-framework.md](llm-and-agent-framework.md) | Which LLM provider and agent framework fit the investigation agent? |
+| [serving-storage-hosting.md](serving-storage-hosting.md) | What serves, stores, hosts and observes the system? |
+| [web-3d-digital-twin.md](web-3d-digital-twin.md) | Which web 3D technology should render the digital twin? |
+| [papers-aquaculture.md](papers-aquaculture.md) | Reading list: AI for aquaculture water quality |
+| [papers-agentic.md](papers-agentic.md) | Reading list: agentic systems and LLM engineering |

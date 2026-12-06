@@ -8,7 +8,7 @@ The papers behind this project's design, in two tracks. Each entry gives the one
 
 ## Part 1 — Aquaculture and water quality
 
-Full notes: [`docs/research/papers-aquaculture.md`](https://github.com/mc2068/tunisia-fishfarm-ai/blob/research/papers-aquaculture/docs/research/papers-aquaculture.md) · ticket [Papers: AI for aquaculture water quality](https://github.com/mc2068/tunisia-fishfarm-ai/issues/9)
+Full notes: [`docs/research/papers-aquaculture.md`](research/papers-aquaculture.md) · ticket [Papers: AI for aquaculture water quality](https://github.com/mc2068/tunisia-fishfarm-ai/issues/9)
 
 ### Framing
 | Paper | What we take from it |
@@ -53,7 +53,7 @@ Full notes: [`docs/research/papers-aquaculture.md`](https://github.com/mc2068/tu
 
 ## Part 2 — Agentic systems and LLM engineering
 
-Full notes: [`docs/research/papers-agentic.md`](https://github.com/mc2068/tunisia-fishfarm-ai/blob/research/papers-agentic/docs/research/papers-agentic.md) · ticket [Papers: agentic systems and LLM engineering](https://github.com/mc2068/tunisia-fishfarm-ai/issues/10)
+Full notes: [`docs/research/papers-agentic.md`](research/papers-agentic.md) · ticket [Papers: agentic systems and LLM engineering](https://github.com/mc2068/tunisia-fishfarm-ai/issues/10)
 
 ### Tool use
 | Paper | What we take from it |
