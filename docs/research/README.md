@@ -16,6 +16,7 @@ Each file follows the same structure:
 |---|---|
 | [fish-threats.md](fish-threats.md) | What threatens fish in Tunisian sea cages? |
 | [public-ocean-data.md](public-ocean-data.md) | Which public data can watch a Tunisian bay? |
+| [copernicus-monastir-coverage.md](copernicus-monastir-coverage.md) | Do Copernicus Marine cells cover the Bay of Monastir farms? |
 | [competitive-landscape.md](competitive-landscape.md) | Who already sells aquaculture monitoring? |
 | [whatsapp-and-darja.md](whatsapp-and-darja.md) | How do we reach farm managers on WhatsApp, and can an LLM handle Darja? |
 | [llm-and-agent-framework.md](llm-and-agent-framework.md) | Which LLM provider and agent framework fit the investigation agent? |
