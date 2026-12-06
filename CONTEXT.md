@@ -80,6 +80,13 @@ A live 3D view of a bay, its farms and cages, driven by the same readings, inves
 **Scenario**
 A fixed, replayable account of what happens in a bay over a stretch of time — cage readings and sensor faults, the public data for a real date, and any official notices — together with its expected outcome. A scenario plays out an incident, a look-alike or a quiet day, and drives both evaluation runs and the digital twin.
 
+**Scenario run**
+One play of a scenario through the system: its readings, anomalies, investigations, verdicts and alerts are kept apart from live operation, and its alerts are recorded as "would have sent" but never delivered. Evaluation runs and demonstrations on the digital twin are scenario runs.
+
+**Playback**
+Showing a recorded scenario run again, event by event, without running any agent or calling any model.
+_Avoid_: replay (the public-data sources' *replay mode* is a different thing: frozen data served to a scenario run).
+
 **Expected outcome**
 A scenario's answer key, written before any run and never changed to match one: the expected verdict level (and, for an honestly borderline case, one other acceptable level), the incident type, the affected cages, the onset, and the key evidence a correct verdict must cite.
 
