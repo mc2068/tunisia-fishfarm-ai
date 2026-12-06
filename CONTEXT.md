@@ -23,31 +23,40 @@ The second person on a farm's alert list — typically the foreman. A *warn* ale
 **Reading**
 One value of one water or weather parameter, at one place and one time — for example dissolved oxygen at cage 3 at 02:15. A reading comes either from a cage sensor or from a public data source (forecast, satellite or weather).
 
+**Official notice**
+A warning or ban issued by a public authority for a bay or governorate — for example an INM storm warning, or a ministry harmful-algal-bloom or fishing-ban notice — with its issuer and time. An official notice is not a reading, but it can raise an anomaly and serve as evidence.
+
+**Authority**
+How directly a reading describes the water at a cage: **on-site** (a cage sensor) or **regional** (public data describing the water mass around the bay). On-site readings outrank regional ones for the water at the cage now.
+
 ## Detection and investigation
 
 **Incident type**
-A kind of event an investigation can conclude has happened or is coming: *hypoxia*, *thermal stress*, *harmful algal bloom*, *storm*, *disease risk*, *cold stress*, *freshwater runoff*, or *sensor fault*. A *sensor fault* conclusion always leads to a *benign* verdict about the water.
+A kind of event an investigation can conclude has happened or is coming: *hypoxia*, *thermal stress*, *harmful algal bloom*, *storm*, *disease risk*, *cold stress*, *freshwater runoff*, or *sensor fault*. A *sensor fault* — a cage sensor reporting a wrong value while the water is fine (drift, stuck value, gap or impossible jump) — always leads to a *benign* verdict about the water, and is reported in the digest as a maintenance note.
 
 **Anomaly**
-A reading, or a forecast, that breaks a rule for its parameter (for example oxygen below a threshold, or a temperature rise faster than a rate). An anomaly is a *suspicion*, not a conclusion.
+A reading, or a forecast, that breaks a rule for its parameter (for example oxygen below a threshold, or a temperature rise faster than a rate). Each anomaly has a scope: one cage, or the whole bay. An anomaly is a *suspicion*, not a conclusion.
 
 **Investigation**
-One run of the supervisor on one anomaly: it plans, dispatches specialists, weighs their evidence and records a verdict. Every investigation ends in exactly one verdict.
+One run of the supervisor on one anomaly, joined by any related anomalies on the same farm while it runs: it dispatches specialists, weighs their evidence and records a verdict. Every investigation ends in exactly one verdict.
 
 **Specialist**
-A focused agent that answers one line of enquiry during an investigation (for example "what does the ocean forecast say?") and returns evidence. Specialists run in parallel and do not talk to the farm manager.
+A focused agent that answers one line of enquiry during an investigation, over one family of data, and returns evidence. There are six: *cage sensors*, *ocean forecast*, *satellite*, *weather and sea state*, *farm history* and *disease risk*. Specialists run in parallel and do not talk to the farm manager.
 
 **Evidence**
-A sourced, timestamped finding a specialist returns: what was checked, what was found, and where it came from.
+A sourced, timestamped finding a specialist returns: what was checked, what was found, where it came from and with what authority, the time the data describes, and whether each incident type is supported, contradicted or untouched by it. Evidence may also record that the data was unavailable.
 
 **Verdict**
 The outcome of an investigation: **benign** (nothing to do), **monitor** (watch closely) or **warn** (act now), with a confidence and the evidence it rests on.
+
+**Guardrail**
+A fixed rule that bounds which verdict levels the evidence allows — for example "an oxygen *warn* needs an on-site reading". The supervisor chooses the verdict within the guardrails.
 
 **Alert**
 A verdict delivered to a farm manager. A *warn* verdict is sent at once, at any hour, and escalates to the backup contact if not acknowledged; *monitor* verdicts are gathered into the morning digest; *benign* verdicts are recorded but never sent.
 
 **Digest**
-One daily message to the farm manager that gathers the past day's *monitor* verdicts.
+One daily message to the farm manager that gathers the past day's *monitor* verdicts and sensor-fault maintenance notes.
 
 **Playbook**
 The fixed, sourced list of possible actions for each incident type (for example "start aeration", "stop feeding", "call the regional veterinarian"). An alert may suggest only actions from the playbook, each with its source; the farm manager decides.
