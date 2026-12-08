@@ -1,0 +1,132 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="0 0 1120 432" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="roadmap-title roadmap-desc" id="roadmap-root">
+        <title id="roadmap-title">Where the map stands</title>
+        <desc id="roadmap-desc">Board of the planning map: sixteen tickets closed with ADRs 0000 to 0022, five open questions on the frontier, three tickets blocked behind them, then the MVP spec, then build milestones.</desc>
+        <defs>
+      <style>#roadmap-root { --color-paper: #f5f5f5; --color-ink: #2d3142; --color-muted: #4f5d75; --color-accent: #bf4520;
+      --font-sans: 'Geist', system-ui, sans-serif; --font-serif: 'Instrument Serif', Georgia, serif; --font-mono: 'Geist Mono', ui-monospace, monospace; }
+      #roadmap-root { font-family: var(--font-sans); color: var(--color-ink); }
+      #roadmap-root .diagram-container { width: 100%; overflow-x: auto; }
+      @media print {
+#roadmap-root .diagram-container { overflow-x: visible; }
+}</style>
+<marker id="roadmap-arrow" markerWidth="8" markerHeight="6" refX="7" refY="3" orient="auto"><polygon points="0 0, 8 3, 0 6" fill="#4f5d75"/></marker>
+<marker id="roadmap-arrow-start" markerWidth="8" markerHeight="6" refX="1" refY="3" orient="auto"><polygon points="8 0, 0 3, 8 6" fill="#4f5d75"/></marker>
+<marker id="roadmap-arrow-accent" markerWidth="8" markerHeight="6" refX="7" refY="3" orient="auto"><polygon points="0 0, 8 3, 0 6" fill="#bf4520"/></marker>
+<marker id="roadmap-arrow-accent-start" markerWidth="8" markerHeight="6" refX="1" refY="3" orient="auto"><polygon points="8 0, 0 3, 8 6" fill="#bf4520"/></marker>
+<marker id="roadmap-arrow-link" markerWidth="8" markerHeight="6" refX="7" refY="3" orient="auto"><polygon points="0 0, 8 3, 0 6" fill="#2e5aa8"/></marker>
+<marker id="roadmap-arrow-link-start" markerWidth="8" markerHeight="6" refX="1" refY="3" orient="auto"><polygon points="8 0, 0 3, 8 6" fill="#2e5aa8"/></marker>
+        </defs>
+        <rect width="100%" height="100%" fill="#f5f5f5"/>
+<rect x="20" y="40" width="200" height="332" rx="8" fill="#2d3142" fill-opacity="0.02"/>
+<text x="36" y="60" fill="#2d3142" font-size="12" font-weight="600" font-family="'Geist', system-ui, sans-serif">Decided</text>
+<rect x="176" y="48" width="28" height="16" rx="2" fill="none" stroke="#2d3142" stroke-width="0.8" stroke-opacity="0.40"/>
+<text x="190.0" y="59" fill="#2d3142" font-size="8" font-family="'Geist Mono', ui-monospace, monospace" text-anchor="middle" fill-opacity="0.8">16</text>
+<line x1="20" y1="76" x2="220" y2="76" stroke="#2d3142" stroke-width="1" stroke-opacity="0.20"/>
+<rect x="240" y="40" width="200" height="332" rx="8" fill="#2d3142" fill-opacity="0.02"/>
+<text x="256" y="60" fill="#2d3142" font-size="12" font-weight="600" font-family="'Geist', system-ui, sans-serif">Frontier</text>
+<rect x="396" y="48" width="28" height="16" rx="2" fill="none" stroke="#2d3142" stroke-width="0.8" stroke-opacity="0.40"/>
+<text x="410.0" y="59" fill="#2d3142" font-size="8" font-family="'Geist Mono', ui-monospace, monospace" text-anchor="middle" fill-opacity="0.8">5</text>
+<line x1="240" y1="76" x2="440" y2="76" stroke="#2d3142" stroke-width="1" stroke-opacity="0.20"/>
+<rect x="460" y="40" width="200" height="332" rx="8" fill="#2d3142" fill-opacity="0.02"/>
+<text x="476" y="60" fill="#2d3142" font-size="12" font-weight="600" font-family="'Geist', system-ui, sans-serif">Blocked</text>
+<rect x="616" y="48" width="28" height="16" rx="2" fill="none" stroke="#2d3142" stroke-width="0.8" stroke-opacity="0.40"/>
+<text x="630.0" y="59" fill="#2d3142" font-size="8" font-family="'Geist Mono', ui-monospace, monospace" text-anchor="middle" fill-opacity="0.8">3</text>
+<line x1="460" y1="76" x2="660" y2="76" stroke="#2d3142" stroke-width="1" stroke-opacity="0.20"/>
+<rect x="680" y="40" width="200" height="332" rx="8" fill="#2d3142" fill-opacity="0.02"/>
+<text x="696" y="60" fill="#2d3142" font-size="12" font-weight="600" font-family="'Geist', system-ui, sans-serif">Spec</text>
+<rect x="836" y="48" width="28" height="16" rx="2" fill="none" stroke="#2d3142" stroke-width="0.8" stroke-opacity="0.40"/>
+<text x="850.0" y="59" fill="#2d3142" font-size="8" font-family="'Geist Mono', ui-monospace, monospace" text-anchor="middle" fill-opacity="0.8">1</text>
+<line x1="680" y1="76" x2="880" y2="76" stroke="#2d3142" stroke-width="1" stroke-opacity="0.20"/>
+<rect x="900" y="40" width="200" height="332" rx="8" fill="#2d3142" fill-opacity="0.02"/>
+<text x="916" y="60" fill="#2d3142" font-size="12" font-weight="600" font-family="'Geist', system-ui, sans-serif">Build</text>
+<rect x="1044" y="48" width="40" height="16" rx="2" fill="none" stroke="#2d3142" stroke-width="0.8" stroke-opacity="0.40"/>
+<text x="1064.0" y="59" fill="#2d3142" font-size="8" font-family="'Geist Mono', ui-monospace, monospace" text-anchor="middle" fill-opacity="0.8">next</text>
+<line x1="900" y1="76" x2="1100" y2="76" stroke="#2d3142" stroke-width="1" stroke-opacity="0.20"/>
+<rect x="32" y="88" width="176" height="56" rx="6" fill="#2d3142" stroke="#4f5d75" stroke-width="1" fill-opacity="0.05"/>
+<text x="44" y="111" fill="#2d3142" font-size="12" font-weight="600" font-family="'Geist', system-ui, sans-serif">16 tickets closed</text>
+<text x="44" y="127" fill="#4f5d75" font-size="9" font-family="'Geist Mono', ui-monospace, monospace">research · grilling · tasks</text>
+<rect x="32" y="156" width="176" height="56" rx="6" fill="#2d3142" stroke="#4f5d75" stroke-width="1" fill-opacity="0.05"/>
+<text x="44" y="179" fill="#2d3142" font-size="12" font-weight="600" font-family="'Geist', system-ui, sans-serif">ADRs 0000–0022</text>
+<text x="44" y="195" fill="#4f5d75" font-size="9" font-family="'Geist Mono', ui-monospace, monospace">0006 + 0008 still Proposed</text>
+<rect x="252" y="88" width="176" height="56" rx="6" fill="#bf4520" stroke="#bf4520" stroke-width="1" fill-opacity="0.08"/>
+<text x="264" y="111" fill="#2d3142" font-size="12" font-weight="600" font-family="'Geist', system-ui, sans-serif">Design direction</text>
+<text x="264" y="127" fill="#4f5d75" font-size="9" font-family="'Geist Mono', ui-monospace, monospace">#39 · blocks 3 tickets</text>
+<rect x="252" y="156" width="176" height="56" rx="6" fill="#ffffff" stroke="#2d3142" stroke-width="1"/>
+<text x="264" y="179" fill="#2d3142" font-size="12" font-weight="600" font-family="'Geist', system-ui, sans-serif">Sensor realism</text>
+<text x="264" y="195" fill="#4f5d75" font-size="9" font-family="'Geist Mono', ui-monospace, monospace">#28 · blocks #16 #18</text>
+<rect x="252" y="224" width="176" height="56" rx="6" fill="#ffffff" stroke="#2d3142" stroke-width="1"/>
+<text x="264" y="247" fill="#2d3142" font-size="12" font-weight="600" font-family="'Geist', system-ui, sans-serif">WhatsApp exchanges</text>
+<text x="264" y="263" fill="#4f5d75" font-size="9" font-family="'Geist Mono', ui-monospace, monospace">#15 · blocks #18</text>
+<rect x="252" y="292" width="176" height="56" rx="6" fill="#ffffff" stroke="#2d3142" stroke-width="1"/>
+<text x="264" y="315" fill="#2d3142" font-size="12" font-weight="600" font-family="'Geist', system-ui, sans-serif">Scenarios + Darja set</text>
+<text x="264" y="331" fill="#4f5d75" font-size="9" font-family="'Geist Mono', ui-monospace, monospace">#36 #37 · block #38</text>
+<rect x="472" y="88" width="176" height="56" rx="6" fill="#2d3142" stroke="#2d3142" stroke-width="1" stroke-dasharray="4,3" fill-opacity="0.02" stroke-opacity="0.4"/>
+<text x="484" y="111" fill="#2d3142" font-size="12" font-weight="600" font-family="'Geist', system-ui, sans-serif">3D twin storyboard</text>
+<text x="484" y="127" fill="#4f5d75" font-size="9" font-family="'Geist Mono', ui-monospace, monospace">#16 · needs #28 #39</text>
+<rect x="472" y="156" width="176" height="56" rx="6" fill="#2d3142" stroke="#2d3142" stroke-width="1" stroke-dasharray="4,3" fill-opacity="0.02" stroke-opacity="0.4"/>
+<text x="484" y="179" fill="#2d3142" font-size="12" font-weight="600" font-family="'Geist', system-ui, sans-serif">Code layout</text>
+<text x="484" y="195" fill="#4f5d75" font-size="9" font-family="'Geist Mono', ui-monospace, monospace">#17 · needs #16 #39</text>
+<rect x="472" y="224" width="176" height="56" rx="6" fill="#2d3142" stroke="#2d3142" stroke-width="1" stroke-dasharray="4,3" fill-opacity="0.02" stroke-opacity="0.4"/>
+<text x="484" y="247" fill="#2d3142" font-size="12" font-weight="600" font-family="'Geist', system-ui, sans-serif">Supervisor bake-off</text>
+<text x="484" y="263" fill="#4f5d75" font-size="9" font-family="'Geist Mono', ui-monospace, monospace">#38 · needs #36 #37</text>
+<rect x="692" y="88" width="176" height="56" rx="6" fill="#2d3142" stroke="#2d3142" stroke-width="1" stroke-dasharray="4,3" fill-opacity="0.02" stroke-opacity="0.4"/>
+<text x="704" y="111" fill="#2d3142" font-size="12" font-weight="600" font-family="'Geist', system-ui, sans-serif">MVP spec</text>
+<text x="704" y="127" fill="#4f5d75" font-size="9" font-family="'Geist Mono', ui-monospace, monospace">#18 · needs #15-17 #28 #39</text>
+<rect x="912" y="88" width="176" height="56" rx="6" fill="#2d3142" stroke="#2d3142" stroke-width="1" stroke-dasharray="4,3" fill-opacity="0.02" stroke-opacity="0.4"/>
+<text x="924" y="111" fill="#2d3142" font-size="12" font-weight="600" font-family="'Geist', system-ui, sans-serif">Build milestones</text>
+<text x="924" y="127" fill="#4f5d75" font-size="9" font-family="'Geist Mono', ui-monospace, monospace">set in docs/spec.md (#18)</text>
+<rect x="912" y="156" width="176" height="56" rx="6" fill="#2d3142" stroke="#2d3142" stroke-width="1" stroke-dasharray="4,3" fill-opacity="0.02" stroke-opacity="0.4"/>
+<text x="924" y="179" fill="#2d3142" font-size="12" font-weight="600" font-family="'Geist', system-ui, sans-serif">First build milestone</text>
+<text x="924" y="195" fill="#4f5d75" font-size="9" font-family="'Geist Mono', ui-monospace, monospace">#38 settles 0006 · 0008</text>
+<line x1="32" y1="392" x2="1088" y2="392" stroke="#2d3142" stroke-width="0.8" stroke-opacity="0.1"/>
+<text x="32" y="408" fill="#4f5d75" font-size="8" font-family="'Geist Mono', ui-monospace, monospace" letter-spacing="0.14em">LEGEND</text>
+<rect x="112" y="400" width="16" height="10" rx="2" fill="#2d3142" stroke="#4f5d75" stroke-width="1" fill-opacity="0.05"/>
+<text x="136" y="408" fill="#4f5d75" font-size="9" font-family="'Geist', system-ui, sans-serif">Done</text>
+<rect x="188" y="400" width="16" height="10" rx="2" fill="#bf4520" stroke="#bf4520" stroke-width="1" fill-opacity="0.08"/>
+<text x="212" y="408" fill="#4f5d75" font-size="9" font-family="'Geist', system-ui, sans-serif">Take next</text>
+<rect x="292" y="400" width="16" height="10" rx="2" fill="#ffffff" stroke="#2d3142" stroke-width="1"/>
+<text x="316" y="408" fill="#4f5d75" font-size="9" font-family="'Geist', system-ui, sans-serif">Open, unblocked</text>
+<rect x="428" y="400" width="16" height="10" rx="2" fill="#2d3142" stroke="#2d3142" stroke-width="1" stroke-dasharray="4,3" fill-opacity="0.02" stroke-opacity="0.4"/>
+<text x="452" y="408" fill="#4f5d75" font-size="9" font-family="'Geist', system-ui, sans-serif">Waiting on other tickets</text>
+<line x1="32" y1="392" x2="1088" y2="392" stroke="#2d3142" stroke-width="0.8" stroke-opacity="0.1"/>
+<text x="32" y="408" fill="#4f5d75" font-size="8" font-family="'Geist Mono', ui-monospace, monospace" letter-spacing="0.14em">LEGEND</text>
+<rect x="112" y="400" width="16" height="10" rx="2" fill="#2d3142" stroke="#4f5d75" stroke-width="1" fill-opacity="0.05"/>
+<text x="136" y="408" fill="#4f5d75" font-size="9" font-family="'Geist', system-ui, sans-serif">Done</text>
+<rect x="188" y="400" width="16" height="10" rx="2" fill="#bf4520" stroke="#bf4520" stroke-width="1" fill-opacity="0.08"/>
+<text x="212" y="408" fill="#4f5d75" font-size="9" font-family="'Geist', system-ui, sans-serif">Take next</text>
+<rect x="292" y="400" width="16" height="10" rx="2" fill="#ffffff" stroke="#2d3142" stroke-width="1"/>
+<text x="316" y="408" fill="#4f5d75" font-size="9" font-family="'Geist', system-ui, sans-serif">Open, unblocked</text>
+<rect x="428" y="400" width="16" height="10" rx="2" fill="#2d3142" stroke="#2d3142" stroke-width="1" stroke-dasharray="4,3" fill-opacity="0.02" stroke-opacity="0.4"/>
+<text x="452" y="408" fill="#4f5d75" font-size="9" font-family="'Geist', system-ui, sans-serif">Waiting on other tickets</text>
+<line x1="32" y1="392" x2="1088" y2="392" stroke="#2d3142" stroke-width="0.8" stroke-opacity="0.1"/>
+<text x="32" y="408" fill="#4f5d75" font-size="8" font-family="'Geist Mono', ui-monospace, monospace" letter-spacing="0.14em">LEGEND</text>
+<rect x="112" y="400" width="16" height="10" rx="2" fill="#2d3142" stroke="#4f5d75" stroke-width="1" fill-opacity="0.05"/>
+<text x="136" y="408" fill="#4f5d75" font-size="9" font-family="'Geist', system-ui, sans-serif">Done</text>
+<rect x="188" y="400" width="16" height="10" rx="2" fill="#bf4520" stroke="#bf4520" stroke-width="1" fill-opacity="0.08"/>
+<text x="212" y="408" fill="#4f5d75" font-size="9" font-family="'Geist', system-ui, sans-serif">Take next</text>
+<rect x="292" y="400" width="16" height="10" rx="2" fill="#ffffff" stroke="#2d3142" stroke-width="1"/>
+<text x="316" y="408" fill="#4f5d75" font-size="9" font-family="'Geist', system-ui, sans-serif">Open, unblocked</text>
+<rect x="428" y="400" width="16" height="10" rx="2" fill="#2d3142" stroke="#2d3142" stroke-width="1" stroke-dasharray="4,3" fill-opacity="0.02" stroke-opacity="0.4"/>
+<text x="452" y="408" fill="#4f5d75" font-size="9" font-family="'Geist', system-ui, sans-serif">Waiting on other tickets</text>
+<line x1="32" y1="392" x2="1088" y2="392" stroke="#2d3142" stroke-width="0.8" stroke-opacity="0.1"/>
+<text x="32" y="408" fill="#4f5d75" font-size="8" font-family="'Geist Mono', ui-monospace, monospace" letter-spacing="0.14em">LEGEND</text>
+<rect x="112" y="400" width="16" height="10" rx="2" fill="#2d3142" stroke="#4f5d75" stroke-width="1" fill-opacity="0.05"/>
+<text x="136" y="408" fill="#4f5d75" font-size="9" font-family="'Geist', system-ui, sans-serif">Done</text>
+<rect x="188" y="400" width="16" height="10" rx="2" fill="#bf4520" stroke="#bf4520" stroke-width="1" fill-opacity="0.08"/>
+<text x="212" y="408" fill="#4f5d75" font-size="9" font-family="'Geist', system-ui, sans-serif">Take next</text>
+<rect x="292" y="400" width="16" height="10" rx="2" fill="#ffffff" stroke="#2d3142" stroke-width="1"/>
+<text x="316" y="408" fill="#4f5d75" font-size="9" font-family="'Geist', system-ui, sans-serif">Open, unblocked</text>
+<rect x="428" y="400" width="16" height="10" rx="2" fill="#2d3142" stroke="#2d3142" stroke-width="1" stroke-dasharray="4,3" fill-opacity="0.02" stroke-opacity="0.4"/>
+<text x="452" y="408" fill="#4f5d75" font-size="9" font-family="'Geist', system-ui, sans-serif">Waiting on other tickets</text>
+<line x1="32" y1="392" x2="1088" y2="392" stroke="#2d3142" stroke-width="0.8" stroke-opacity="0.1"/>
+<text x="32" y="408" fill="#4f5d75" font-size="8" font-family="'Geist Mono', ui-monospace, monospace" letter-spacing="0.14em">LEGEND</text>
+<rect x="112" y="400" width="16" height="10" rx="2" fill="#2d3142" stroke="#4f5d75" stroke-width="1" fill-opacity="0.05"/>
+<text x="136" y="408" fill="#4f5d75" font-size="9" font-family="'Geist', system-ui, sans-serif">Done</text>
+<rect x="188" y="400" width="16" height="10" rx="2" fill="#bf4520" stroke="#bf4520" stroke-width="1" fill-opacity="0.08"/>
+<text x="212" y="408" fill="#4f5d75" font-size="9" font-family="'Geist', system-ui, sans-serif">Take next</text>
+<rect x="292" y="400" width="16" height="10" rx="2" fill="#ffffff" stroke="#2d3142" stroke-width="1"/>
+<text x="316" y="408" fill="#4f5d75" font-size="9" font-family="'Geist', system-ui, sans-serif">Open, unblocked</text>
+<rect x="428" y="400" width="16" height="10" rx="2" fill="#2d3142" stroke="#2d3142" stroke-width="1" stroke-dasharray="4,3" fill-opacity="0.02" stroke-opacity="0.4"/>
+<text x="452" y="408" fill="#4f5d75" font-size="9" font-family="'Geist', system-ui, sans-serif">Waiting on other tickets</text>
+      </svg>
