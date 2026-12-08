@@ -27,6 +27,8 @@ A system that watches the water around each cage and, when something looks wrong
 
 The vocabulary above is defined precisely in [`CONTEXT.md`](CONTEXT.md).
 
+For the whole picture on a few pages (system context, containers, the investigation flow, the domain model and the roadmap), see the [architecture overview](docs/architecture/index.md).
+
 ## Status
 
 The project is in its **design phase**. Every open question is tracked as an issue on the planning map:
@@ -42,6 +44,7 @@ Each technology choice is recorded as an Architecture Decision Record in [`docs/
 ├── CONTEXT.md            # Domain glossary — the project's shared language
 ├── docs/
 │   ├── adr/              # Architecture Decision Records
+│   ├── architecture/     # Overview diagrams and how they fit together
 │   ├── research/         # Research findings that back decisions
 │   └── planning.md       # How the planning map and its issues work
 └── .github/              # Issue and pull-request templates
