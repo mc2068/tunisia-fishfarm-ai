@@ -1,0 +1,54 @@
+name: Live failure
+description: A confirmed wrong result in live operation. Every one becomes a scenario.
+title: "live failure: <short description>"
+labels: ["live-failure"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Every confirmed live failure becomes a scenario before the next milestone ([docs/evaluation/README.md §5](https://github.com/mc2068/tunisia-fishfarm-ai/blob/main/docs/evaluation/README.md#5-live-failures-become-scenarios)).
+        **Never paste a farm manager's message.** Paraphrase it.
+  - type: dropdown
+    id: kind
+    attributes:
+      label: Kind of failure
+      options:
+        - Missed or late warn
+        - False warn
+        - Wrong verdict level (other)
+        - Invalid trace
+        - Citation-check failure
+        - Liaison intent read wrongly
+    validations:
+      required: true
+  - type: input
+    id: investigation
+    attributes:
+      label: Investigation or liaison turn id, and its trace link
+    validations:
+      required: true
+  - type: textarea
+    id: happened
+    attributes:
+      label: What actually happened
+      description: The ground truth, from readings, notices or what the farm manager reported. This becomes the expected outcome, never what the system said.
+    validations:
+      required: true
+  - type: textarea
+    id: system
+    attributes:
+      label: What the system did
+    validations:
+      required: true
+  - type: input
+    id: date
+    attributes:
+      label: Live date whose public data the scenario will freeze
+      placeholder: YYYY-MM-DD
+    validations:
+      required: true
+  - type: textarea
+    id: failure-mode
+    attributes:
+      label: Failure mode
+      description: An existing entry in docs/evaluation/failure-modes.md, or a new one, and its home (check, criterion or scenario).
