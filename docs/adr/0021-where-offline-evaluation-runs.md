@@ -49,3 +49,7 @@ GitHub Actions is free for public repositories ([free-tiers-hosting-and-models.m
 ## In brief
 
 Checks are split by what they cost. Everything that needs no model runs free on every pull request and blocks the merge: guardrails, fallback verdict, pseudonymisation, run isolation. The model-scored scenario suite runs when prompts or models change and at milestones, and is recorded as a LangSmith experiment with a committed summary. Pull requests stay guarded without spending money on every push.
+
+## Related
+
+- [ADR 0023](0023-llm-judges-are-aligned-and-versioned-before-they-gate.md): how the judged scores in these experiments are aligned, corrected and versioned. The process rules are in [`docs/evaluation/README.md`](../evaluation/README.md).
